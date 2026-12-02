@@ -16,8 +16,6 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-import utils.transport
-import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets" / "languages.svg"
 USER = "AzizurRahmanEmon"
